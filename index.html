@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: October 16, 2026 --><html lang="en-us" >
+<!-- Last Published: November 8, 2026 --><html lang="en-us" >
 
 
 <head>
@@ -90,6 +90,8 @@
       
       
       
+      
+        
       
         
       
@@ -235,7 +237,7 @@
   
   
   
-  <link rel="stylesheet" href="/css/wowchemy.e7ef7c6b99f74958d4624ff1de85c2ae.css" />
+  <link rel="stylesheet" href="/css/wowchemy.815346f1b615ea8dfe0d29c44322e069.css" />
 
   
   
@@ -353,7 +355,7 @@
 <meta property="og:description" content="Personal website detailing research and teaching efforts." /><meta property="og:image" content="https://wmkouw.github.io/media/icon_hu_3493f95431143977.png" /><meta property="og:locale" content="en-us" />
 
   
-    <meta property="og:updated_time" content="2026-10-15T10:50:00&#43;00:00" />
+    <meta property="og:updated_time" content="2026-11-05T16:20:00&#43;00:00" />
   
 
 
@@ -1106,6 +1108,139 @@
 
 
 
+<section id="explainer" class="home-section wg-markdown  "  >
+ <div class="home-section-bg " >
+   
+ </div>
+  <div class="container">
+
+  
+    <div class="row  justify-content-center">
+    
+      
+        <div class="section-heading col-12 mb-3 text-center">
+          <h1 class="mb-0">From models to robots</h1>
+          
+        </div>
+      
+    
+  
+
+    
+
+
+
+
+
+
+
+
+
+  <div class="col-12">
+    
+
+<figure class="explainer" data-explainer>
+  <div class="explainer-tabs" role="tablist" aria-label="Explainer chapters">
+    <button type="button" role="tab" data-scene="0"><span>1</span> Probabilistic models</button>
+    <button type="button" role="tab" data-scene="1"><span>2</span> Message passing</button>
+    <button type="button" role="tab" data-scene="2"><span>3</span> Active inference</button>
+    <button type="button" role="tab" data-scene="3"><span>4</span> Robots</button>
+  </div>
+  <div class="explainer-stage">
+    <canvas aria-hidden="true"></canvas>
+  </div>
+  <div class="explainer-bar">
+    <button type="button" class="explainer-play" aria-label="Pause animation">
+      <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+      <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.2v11.6c0 .6.7 1 1.2.6l9-5.8c.5-.3.5-1 0-1.3l-9-5.8C4.7 1.2 4 1.6 4 2.2z"/></svg>
+    </button>
+    <div class="explainer-progress" aria-hidden="true"><span></span></div>
+  </div>
+  <ol class="explainer-captions">
+    <li data-caption="0"><strong>Probabilistic models.</strong> A probabilistic model expresses beliefs about hidden quantities as probability distributions. Each observation reweights the belief through Bayes' rule, and today's posterior becomes tomorrow's prior.</li>
+    <li data-caption="1"><strong>Message passing on factor graphs.</strong> A factor graph splits a large model into small local pieces. Inference becomes local computation: observations and the parameter prior send messages into the graph, messages sweep forward and backward along the edges, and every belief is the product of the messages that meet on its edge. The same messages then flow up to the shared parameters θ, so the model learns while it infers.</li>
+    <li data-caption="2"><strong>Active inference agents.</strong> An agent closes the loop with its world. It infers where it is, imagines the consequences of candidate plans and picks the plan with the lowest expected free energy: a trade-off between risk (missing the goal) and ambiguity (not knowing what is going on). Here it first seeks out an informative landmark before heading to the goal.</li>
+    <li data-caption="3"><strong>Deployed on robots.</strong> The same loop runs onboard a legged robot in a messier world. On slippery ground its uncertainty grows and it slows down, when landmarks come into view it regains confidence, and when a pedestrian crosses its path it yields and replans.</li>
+  </ol>
+</figure>
+<script src="/js/explainer.min.92b3355ebe14e61e8db0b8e3ff05901be27fb9a3577aa4d07608526be2cf7056.js" integrity="sha256-krM1Xr4U5h6NsLjj/wWQG&#43;J/uaNXeqTQdghSa&#43;LPcFY=" defer></script>
+
+
+  </div>
+
+
+
+  
+    </div>
+  
+
+  </div>
+</section>
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <section id="projects" class="home-section wg-portfolio  "  >
  <div class="home-section-bg " >
    
@@ -1189,7 +1324,7 @@
                   
                 
               
-              <a href="#" data-filter=".js-id-physical-ai" class="btn btn-primary btn-lg">Autonomous robots</a>
+              <a href="#" data-filter=".js-id-robots" class="btn btn-primary btn-lg">Robots</a>
             
               
               
@@ -1198,7 +1333,7 @@
                   
                 
               
-              <a href="#" data-filter=".js-id-eventdriven-computing" class="btn btn-primary btn-lg">Event-driven computing</a>
+              <a href="#" data-filter=".js-id-control" class="btn btn-primary btn-lg">Control</a>
             
               
               
@@ -1207,7 +1342,16 @@
                   
                 
               
-              <a href="#" data-filter=".js-id-adaptation" class="btn btn-primary btn-lg">Adaptation</a>
+              <a href="#" data-filter=".js-id-computation" class="btn btn-primary btn-lg">Computation</a>
+            
+              
+              
+              
+                
+                  
+                
+              
+              <a href="#" data-filter=".js-id-theory" class="btn btn-primary btn-lg">Theory</a>
             
           </div>
         </div>
@@ -1242,7 +1386,7 @@
     
       
         
-          <div class="col-12 isotope-item js-id-active-inference js-id-smart-mobility js-id-agents js-id-eventdriven-computing">
+          <div class="col-12 isotope-item js-id-agents js-id-computation">
         
         
 
@@ -1267,11 +1411,11 @@
   <div class="media-body">
 
     <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/aim-tt/" >AIM-TT</a>
+      <a href="/project/aimtt/" >AIMTT</a>
     </div>
 
     
-    <a href="/project/aim-tt/"  class="summary-link">
+    <a href="/project/aimtt/"  class="summary-link">
       <div class="article-style">
         AiMTT aims to cultivate a highly skilled and diverse AI talent pool equipped to address the opportunities and challenges of AI in mobility, transport, and logistics. By combining real-world case studies with knowledge development, this initiative fosters deep expertise in the field.
       </div>
@@ -1293,9 +1437,9 @@
     
       
       
-      <a href="/project/aim-tt/" >
-        <img src="/project/aim-tt/featured_hu_2d87e39f2c12e43e.webp" height="100" width="150"
-            alt="AIM-TT" loading="lazy">
+      <a href="/project/aimtt/" >
+        <img src="/project/aimtt/featured_hu_2d87e39f2c12e43e.webp" height="100" width="150"
+            alt="AIMTT" loading="lazy">
       </a>
     
   </div>
@@ -1305,7 +1449,70 @@
     
       
         
-          <div class="col-12 isotope-item js-id-active-inference js-id-quadrupedal-robot js-id-embodied-ai js-id-agents js-id-world-models js-id-physical-ai js-id-adaptation">
+          <div class="col-12 isotope-item js-id-agents js-id-computation">
+        
+        
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+  
+
+
+<div class="media stream-item view-compact">
+  <div class="media-body">
+
+    <div class="section-subheading article-title mb-0 mt-0">
+      <a href="/project/deltas/" >DELTAS</a>
+    </div>
+
+    
+    <a href="/project/deltas/"  class="summary-link">
+      <div class="article-style">
+        Deep Learning for Inverse Lithography and SEM Inspection is a collaboration between ASML B.V. and the Signal Processing Systems group, focusing on deep generative models for lithography and metrology.
+      </div>
+    </a>
+    
+
+    <div class="stream-meta article-metadata">
+
+      
+
+      
+    </div>
+
+    
+
+  </div>
+  <div class="ml-3">
+    
+    
+      
+      
+      <a href="/project/deltas/" >
+        <img src="/project/deltas/featured_hu_6f2b81902bed8fe8.webp" height="100" width="150"
+            alt="DELTAS" loading="lazy">
+      </a>
+    
+  </div>
+</div>
+
+      </div>
+    
+      
+        
+          <div class="col-12 isotope-item js-id-agents js-id-robots">
         
         
 
@@ -1368,7 +1575,7 @@
     
       
         
-          <div class="col-12 isotope-item js-id-active-inference js-id-quadrupedal-robot js-id-embodied-ai js-id-agents js-id-world-models js-id-physical-ai">
+          <div class="col-12 isotope-item js-id-agents js-id-robots js-id-control">
         
         
 
@@ -1431,7 +1638,7 @@
     
       
         
-          <div class="col-12 isotope-item js-id-active-inference js-id-neural-computation js-id-brain-on-chip js-id-eventdriven-computing">
+          <div class="col-12 isotope-item js-id-computation">
         
         
 
@@ -1494,7 +1701,7 @@
     
       
         
-          <div class="col-12 isotope-item js-id-domain-adaptation js-id-machine-learning js-id-adaptation">
+          <div class="col-12 isotope-item js-id-theory">
         
         
 
@@ -1557,7 +1764,7 @@
     
       
         
-          <div class="col-12 isotope-item js-id-domain-adaptation js-id-transfer-learning js-id-machine-learning js-id-pattern-recognition js-id-adaptation">
+          <div class="col-12 isotope-item js-id-theory">
         
         
 
@@ -1771,24 +1978,24 @@
     
 
 
-<div class="pub-list-item view-citation" style="margin-bottom: 1rem; line-height: 1.2">
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
   
 
   
 
-  <span style="font-size:medium" class="article-metadata li-cite-author">
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
     
 
   <span class="author-highlighted">
       Wouter M. Kouw</span>.
-  </span><br>
-  <span style="font-size:medium">
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
     <a href="/publication/efe-as-cbfe/">Expected free energy as an information constraint on the Bethe Lagrangian</a>.
-  </span><br>
-  <span style="font-size:medium"> International Workshop on Active Inference,
-  2026.</span>
+  </div>
+  <div style="font-size:0.85rem"> International Workshop on Active Inference,
+  2026.</div>
   
-  <div class="btn-links" style="margin-top: -0.5rem">
+  <div class="btn-links">
     
 
 
@@ -1841,12 +2048,12 @@
     
 
 
-<div class="pub-list-item view-citation" style="margin-bottom: 1rem; line-height: 1.2">
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
   
 
   
 
-  <span style="font-size:medium" class="article-metadata li-cite-author">
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
     
 
   <span >
@@ -1855,12 +2062,50 @@
       Ruud Van Sloun</span>, <span >
       Harm Belt</span>, <span class="author-highlighted">
       Wouter M. Kouw</span>.
-  </span><br>
-  <span style="font-size:medium">
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
     <a href="/publication/multimodal-aif-sensing/">Balancing time and precision with active sensor selection and positioning</a>.
-  </span><br>
-  <span style="font-size:medium"> International Workshop on Active Inference,
-  2026.</span>
+  </div>
+  <div style="font-size:0.85rem"> International Workshop on Active Inference,
+  2026.</div>
+  
+  <div class="btn-links">
+    
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/project/deltas/">
+    Project
+  </a>
+  
+
+
+
+
+
+
+
+
+
+
+
+  </div>
   
 
 </div>
@@ -1869,24 +2114,24 @@
     
 
 
-<div class="pub-list-item view-citation" style="margin-bottom: 1rem; line-height: 1.2">
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
   
 
   
 
-  <span style="font-size:medium" class="article-metadata li-cite-author">
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
     
 
   <span >
       Joost Leliveld</span>, <span >
       Ömür Arslan</span>, <span class="author-highlighted">
       Wouter M. Kouw</span>.
-  </span><br>
-  <span style="font-size:medium">
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
     <a href="/publication/externalnav-gpvis/">Expected free energy planning with learned external-camera measurement reliability</a>.
-  </span><br>
-  <span style="font-size:medium"> International Workshop on Active Inference,
-  2026.</span>
+  </div>
+  <div style="font-size:0.85rem"> International Workshop on Active Inference,
+  2026.</div>
   
 
 </div>
@@ -1895,26 +2140,26 @@
     
 
 
-<div class="pub-list-item view-citation" style="margin-bottom: 1rem; line-height: 1.2">
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
   
 
   
 
-  <span style="font-size:medium" class="article-metadata li-cite-author">
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
     
 
   <span >
       Ajith Anil Meera</span>, <span >
       Pablo Lanillos</span>, <span class="author-highlighted">
       Wouter M. Kouw</span>.
-  </span><br>
-  <span style="font-size:medium">
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
     <a href="/publication/efe-ipp-robot/">Expected free energy-based informative path planning for robotic mars exploration</a>.
-  </span><br>
-  <span style="font-size:medium"> International Workshop on Active Inference,
-  2026.</span>
+  </div>
+  <div style="font-size:0.85rem"> International Workshop on Active Inference,
+  2026.</div>
   
-  <div class="btn-links" style="margin-top: -0.5rem">
+  <div class="btn-links">
     
 
 
@@ -1965,12 +2210,12 @@
     
 
 
-<div class="pub-list-item view-citation" style="margin-bottom: 1rem; line-height: 1.2">
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
   
 
   
 
-  <span style="font-size:medium" class="article-metadata li-cite-author">
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
     
 
   <span >
@@ -1979,14 +2224,14 @@
       İsmail Şenöz</span>, <span >
       Esther Van Pelt</span>, <span class="author-highlighted">
       Wouter M. Kouw</span>.
-  </span><br>
-  <span style="font-size:medium">
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
     <a href="/publication/ssm-mogp/">A factor graph approach to scalable multi-output Gaussian process regression</a>.
-  </span><br>
-  <span style="font-size:medium"> International Conference on Probabilistic Graphical Models,
-  2026.</span>
+  </div>
+  <div style="font-size:0.85rem"> International Conference on Probabilistic Graphical Models,
+  2026.</div>
   
-  <div class="btn-links" style="margin-top: -0.5rem">
+  <div class="btn-links">
     
 
 
@@ -2039,12 +2284,12 @@
     
 
 
-<div class="pub-list-item view-citation" style="margin-bottom: 1rem; line-height: 1.2">
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
   
 
   
 
-  <span style="font-size:medium" class="article-metadata li-cite-author">
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
     
 
   <span >
@@ -2052,14 +2297,14 @@
       Hongye Wang</span>, <span class="author-highlighted">
       Wouter M. Kouw</span>, <span >
       Bert De Vries</span>.
-  </span><br>
-  <span style="font-size:medium">
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
     <a href="/publication/snn-cartpole/">Spike-based belief propagation in nonlinear dynamical systems</a>.
-  </span><br>
-  <span style="font-size:medium"> International Conference on Neural Computation Theory and Applications,
-  2026.</span>
+  </div>
+  <div style="font-size:0.85rem"> International Conference on Neural Computation Theory and Applications,
+  2026.</div>
   
-  <div class="btn-links" style="margin-top: -0.5rem">
+  <div class="btn-links">
     
 
 
@@ -2078,10 +2323,6 @@
 
 
 
-
-  
-    
-  
 
   
   <a class="btn btn-outline-primary btn-page-header btn-sm" href="/project/bayesbrain/">
@@ -2300,6 +2541,130 @@
   <div class="media-body">
 
     <div class="section-subheading article-title mb-0 mt-0">
+      <a href="/talk/active-inference-for-traffic/" >Active inference for traffic</a>
+    </div>
+
+    
+    <a href="/talk/active-inference-for-traffic/"  class="summary-link">
+      <div class="article-style">
+        Active Inference approaches traffic management as a prediction process in which actors explicitly account for uncertainty and decide in a decentralised way, without losing sight of network-wide goals. Using concrete situations such as route choice, signal control and in-car advice, we explore what this framework means for road authorities and traffic control centres. I present an introduction to active inference, moving from cells to traffic.
+      </div>
+    </a>
+    
+
+    <div class="stream-meta article-metadata">
+
+      
+      <div>
+        <span>
+          Nov 5, 2026 16:20 &mdash; 16:30
+        </span>
+        
+        <span class="middot-divider"></span>
+        <span>Mondai, Delft, Netherlands</span>
+        
+      </div>
+      
+
+      
+    </div>
+
+    
+    <div class="btn-links">
+      
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/project/aimtt/">
+    Project
+  </a>
+  
+
+
+
+
+
+  
+  
+    
+  
+<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://biaslab.org/aim-tt/from-cells-to-traffic.html#cover" target="_blank" rel="noopener">
+  Slides
+</a>
+
+
+
+
+
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+    
+      
+    
+  
+  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/talk/active-inference-for-traffic/AI-MobilityDay2026-Kouw.pdf" >
+    PDF</a>
+
+
+    </div>
+    
+
+  </div>
+  <div class="ml-3">
+    
+    
+  </div>
+</div>
+
+  
+    
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+  
+
+
+<div class="media stream-item view-compact">
+  <div class="media-body">
+
+    <div class="section-subheading article-title mb-0 mt-0">
       <a href="/talk/expected-free-energy-as-an-information-constraint-on-the-bethe-lagrangian/" >Expected free energy as an information constraint on the Bethe Lagrangian</a>
     </div>
 
@@ -2365,129 +2730,6 @@
 
 
 
-
-
-    </div>
-    
-
-  </div>
-  <div class="ml-3">
-    
-    
-  </div>
-</div>
-
-  
-    
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/talk/bayesian-system-identification-by-message-passing-on-factor-graphs/" >Bayesian system identification by message passing on factor graphs</a>
-    </div>
-
-    
-    <a href="/talk/bayesian-system-identification-by-message-passing-on-factor-graphs/"  class="summary-link">
-      <div class="article-style">
-        System identification is an inference problem: given data, what can we infer about the data-generating system? In this talk I develop a Bayesian view of identification in which that inference is carried out as message passing on Forney-style factor graphs.
-      </div>
-    </a>
-    
-
-    <div class="stream-meta article-metadata">
-
-      
-      <div>
-        <span>
-          Sep 23, 2026 08:30 &mdash; 09:30
-        </span>
-        
-        <span class="middot-divider"></span>
-        <span>Kloosterhotel Willibrordhaeghe</span>
-        
-      </div>
-      
-
-      
-    </div>
-
-    
-    <div class="btn-links">
-      
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-  
-  
-    
-  
-<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://github.com/wmkouw/ERNSI2026-talk" target="_blank" rel="noopener">
-  Code
-</a>
-
-
-
-
-
-
-
-
-  
-  
-    
-  
-<a class="btn btn-outline-primary btn-page-header btn-sm" href="/talk/bayesian-system-identification-by-message-passing-on-factor-graphs/ERNSI2026-talk.pdf" target="_blank" rel="noopener">
-  Slides
-</a>
-
-
-
-
-
-
-  
-  
-  
-    
-  
-  
-  
-  
-  
-    
-  
-  <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://wmkouw.github.io/ERNSI2026-talk/" target="_blank" rel="noopener">
-    Demo</a>
 
 
     </div>
@@ -2647,7 +2889,7 @@
 <div class="col-12 col-lg-8">
   <p>
 <a href="https://rxinfer.com">
-  <img src="https://github.com/ReactiveBayes/RxInfer.jl/raw/main/docs/src/assets/biglogo-blacktheme.svg?raw=true&sanitize=true" alt="Alt text" width="300" height="200">
+  <img src="/media/rxinfer-logo.svg" alt="RxInfer logo" width="300" height="200">
 </a>
 </p>
 <p>RxInfer is a powerful Julia package for event-driven variational Bayesian inference, and is used for probabilistic machine learning, signal processing, adaptive control and the design of intelligent agents.</p>

@@ -9743,3 +9743,123 @@ div.chart {
   margin-right: auto;
   margin-bottom: 1rem;
   overflow-x: auto; }
+
+.explainer {
+  --explainer-accent: #1976d2;
+  --explainer-line: rgba(0, 0, 0, 0.12);
+  --explainer-muted: rgba(0, 0, 0, 0.6);
+  margin: 0 auto;
+  max-width: 1100px; }
+
+.dark .explainer {
+  --explainer-accent: #64b5f6;
+  --explainer-line: rgba(255, 255, 255, 0.16);
+  --explainer-muted: rgba(255, 255, 255, 0.65); }
+
+.explainer-tabs,
+.explainer-stage,
+.explainer-bar {
+  display: none; }
+
+.explainer.is-ready .explainer-tabs,
+.explainer.is-ready .explainer-bar {
+  display: flex; }
+
+.explainer.is-ready .explainer-stage {
+  display: block; }
+
+.explainer.is-ready .explainer-captions {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  min-height: 5.5em; }
+  .explainer.is-ready .explainer-captions li {
+    display: none; }
+  .explainer.is-ready .explainer-captions li.is-active {
+    display: block; }
+
+.explainer-tabs {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem; }
+  .explainer-tabs button {
+    font: inherit;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid var(--explainer-line);
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer; }
+    .explainer-tabs button span {
+      display: inline-block;
+      min-width: 1.4em;
+      font-weight: 700;
+      color: var(--explainer-accent); }
+    .explainer-tabs button[aria-selected="true"] {
+      border-color: var(--explainer-accent);
+      background: var(--explainer-accent);
+      color: #fff; }
+      .explainer-tabs button[aria-selected="true"] span {
+        color: #fff; }
+    .explainer-tabs button:focus-visible {
+      outline: 2px solid var(--explainer-accent);
+      outline-offset: 2px; }
+
+.explainer-stage {
+  border: 1px solid var(--explainer-line);
+  border-radius: 12px;
+  overflow: hidden; }
+  .explainer-stage canvas {
+    display: block;
+    width: 100%; }
+
+.explainer-bar {
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem; }
+
+.explainer-play {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--explainer-line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--explainer-accent);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; }
+  .explainer-play svg {
+    width: 0.9rem;
+    height: 0.9rem;
+    fill: currentColor; }
+  .explainer-play .icon-play, .explainer-play.is-paused .icon-pause {
+    display: none; }
+  .explainer-play.is-paused .icon-play {
+    display: block; }
+  .explainer-play:focus-visible {
+    outline: 2px solid var(--explainer-accent);
+    outline-offset: 2px; }
+
+.explainer-progress {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--explainer-line);
+  overflow: hidden; }
+  .explainer-progress span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: var(--explainer-accent); }
+
+.explainer-captions {
+  font-size: 0.9rem;
+  color: var(--explainer-muted); }
+  .explainer-captions strong {
+    color: var(--explainer-accent); }
