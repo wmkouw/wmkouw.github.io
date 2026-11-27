@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: November 8, 2026 --><html lang="en-us" >
+<!-- Last Published: November 27, 2026 --><html lang="en-us" >
 
 
 <head>
@@ -355,7 +355,7 @@
 <meta property="og:description" content="Personal website detailing research and teaching efforts." /><meta property="og:image" content="https://wmkouw.github.io/media/icon_hu_3493f95431143977.png" /><meta property="og:locale" content="en-us" />
 
   
-    <meta property="og:updated_time" content="2026-11-05T16:20:00&#43;00:00" />
+    <meta property="og:updated_time" content="2026-11-19T09:30:00&#43;00:00" />
   
 
 
@@ -935,7 +935,7 @@
           
         
         <li>
-          <a href="https://biaslab.github.io/member/wouter/" target="_blank" rel="noopener" aria-label="user-group">
+          <a href="https://biaslab.org/author/wouter-kouw/" target="_blank" rel="noopener" aria-label="user-group">
             <i class="fas fa-user-group big-icon"></i>
           </a>
         </li>
@@ -984,8 +984,9 @@
     <h1>Biography</h1>
 
     <div class="article-style">
-      <p>Wouter Kouw develops artificially intelligent systems that learn from interaction with their environment. He focuses on probabilistic machine learning systems where inference and decision-making are implemented as message passing on factor graphs. He derives online system identification algorithms for time-varying dynamical systems and free energy minimizing agents that plan actions to simultaneously learn fast and reach a goal. Much of this work concerns actively pursuing informative data points or trials. Applications include multi-joint dynamical systems, mobile robots, heat transfer processes, traffic management, radar tracking, and neuromorphic computing.</p>
-<p>The aim is to bring these agents to legged robot platforms that use contact to resolve perceptual ambiguity and negotiate unknown terrain, with the ultimate goal of automating work that is dangerous or infeasible for humans.</p>
+      <p>Wouter Kouw develops artificially intelligent systems that learn from interactions with their environment. He focuses on probabilistic machine learning systems where inference and decision-making are implemented as message passing on factor graphs. He derives online system identification algorithms for time-varying dynamical systems and free energy minimizing agents that plan actions to reach goals.</p>
+<!-- Data is actively gathered through optimizing information gain, to optimize learning efficiency.  -->
+<p>His flagship project is an autonomous robot that resolves perceptual uncertainty through touch and negotiates challenging environments. Ultimately, these intelligent robots should automate work that is dangerous or impossible for humans.</p>
 <h4 id="intelligence-is-more-than-just-computation-at-scale---its-about-making-sense-of-the-world-under-uncertainty">&ldquo;Intelligence is more than just computation at scale - it&rsquo;s about making sense of the world under uncertainty.&rdquo;</h4>
 
     </div>
@@ -1144,7 +1145,7 @@
     <button type="button" role="tab" data-scene="0"><span>1</span> Probabilistic models</button>
     <button type="button" role="tab" data-scene="1"><span>2</span> Message passing</button>
     <button type="button" role="tab" data-scene="2"><span>3</span> Active inference</button>
-    <button type="button" role="tab" data-scene="3"><span>4</span> Robots</button>
+    <button type="button" role="tab" data-scene="3"><span>4</span> Mobile robots</button>
   </div>
   <div class="explainer-stage">
     <canvas aria-hidden="true"></canvas>
@@ -1158,12 +1159,12 @@
   </div>
   <ol class="explainer-captions">
     <li data-caption="0"><strong>Probabilistic models.</strong> A probabilistic model expresses beliefs about hidden quantities as probability distributions. Each observation reweights the belief through Bayes' rule, and today's posterior becomes tomorrow's prior.</li>
-    <li data-caption="1"><strong>Message passing on factor graphs.</strong> A factor graph splits a large model into small local pieces. Inference becomes local computation: observations and the parameter prior send messages into the graph, messages sweep forward and backward along the edges, and every belief is the product of the messages that meet on its edge. The same messages then flow up to the shared parameters θ, so the model learns while it infers.</li>
-    <li data-caption="2"><strong>Active inference agents.</strong> An agent closes the loop with its world. It infers where it is, imagines the consequences of candidate plans and picks the plan with the lowest expected free energy: a trade-off between risk (missing the goal) and ambiguity (not knowing what is going on). Here it first seeks out an informative landmark before heading to the goal.</li>
-    <li data-caption="3"><strong>Deployed on robots.</strong> The same loop runs onboard a legged robot in a messier world. On slippery ground its uncertainty grows and it slows down, when landmarks come into view it regains confidence, and when a pedestrian crosses its path it yields and replans.</li>
+    <li data-caption="1"><strong>Message passing on factor graphs.</strong> A factor graph splits a large model into small local pieces. Inference becomes local computation: observations, control inputs u<sub>t</sub> and the parameter prior send messages into the graph, messages sweep forward and backward along the edges, and every belief is the product of the messages that meet on its edge. Beyond the present (dashed line) there are no observations yet: a prior on the future controls u<sub>t+1</sub>, … lets the forward messages predict where a plan leads, over as many steps as the planning horizon. The same messages then flow up to the shared parameters θ, so the model learns while it infers.</li>
+    <li data-caption="2"><strong>Active inference agents.</strong> An agent closes the loop with its world. It infers where it is, imagines the consequences of candidate plans u<sub>t+1</sub>, u<sub>t+2</sub>, … in every direction (the fan of lines) and scores each plan with its expected free energy G(u<sub>t+1,…</sub>): a trade-off between goal-seeking (getting closer to the goal) and information-seeking (finding out what is going on). In the spider chart, each spoke points the way one plan goes and its length is that plan's G. The agent executes the plan with the shortest spoke (lowest G). Colours follow the factor graph: controls in red, observations in green, beliefs in purple. Here it first seeks out an informative landmark before heading to the goal.</li>
+    <li data-caption="3"><strong>Deployed on mobile robots.</strong> The same loop runs onboard a legged robot in a messier world. Ahead of it, the dashed line and widening band show its predicted path and how uncertain that prediction becomes further into the future. On slippery ground its uncertainty grows and it slows down, when landmarks come into view it regains confidence, and when a pedestrian crosses its path it yields and replans.</li>
   </ol>
 </figure>
-<script src="/js/explainer.min.92b3355ebe14e61e8db0b8e3ff05901be27fb9a3577aa4d07608526be2cf7056.js" integrity="sha256-krM1Xr4U5h6NsLjj/wWQG&#43;J/uaNXeqTQdghSa&#43;LPcFY=" defer></script>
+<script src="/js/explainer.min.cf4b247ef38cb9252bd830bf9ea3da32c46e677efd83e7abf0023acb446a1982.js" integrity="sha256-z0skfvOMuSUr2DC/nqPaMsRuZ379g&#43;er8AI6y0RqGYI=" defer></script>
 
 
   </div>
@@ -1575,7 +1576,7 @@
     
       
         
-          <div class="col-12 isotope-item js-id-agents js-id-robots js-id-control">
+          <div class="col-12 isotope-item js-id-agents js-id-robots js-id-control js-id-theory">
         
         
 
@@ -2541,6 +2542,116 @@
   <div class="media-body">
 
     <div class="section-subheading article-title mb-0 mt-0">
+      <a href="/talk/probabilistic-numerics-for-semiconductor-manufacturing/" >Probabilistic numerics for semiconductor manufacturing</a>
+    </div>
+
+    
+    <a href="/talk/probabilistic-numerics-for-semiconductor-manufacturing/"  class="summary-link">
+      <div class="article-style">
+        High-tech systems, from lithography machines to chip-design flows, rely on numerical computation such as solving linear systems, integrating differential equations and optimising designs. We present message-passing formulations of linear solvers and ODE solvers, and show how they support adaptive allocation of compute, spending effort only where uncertainty matters.
+      </div>
+    </a>
+    
+
+    <div class="stream-meta article-metadata">
+
+      
+      <div>
+        <span>
+          Nov 19, 2026 09:30 &mdash; 17:30
+        </span>
+        
+        <span class="middot-divider"></span>
+        <span>TU Eindhoven, Netherlands</span>
+        
+      </div>
+      
+
+      
+    </div>
+
+    
+    <div class="btn-links">
+      
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+    
+      
+    
+  
+  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/talk/probabilistic-numerics-for-semiconductor-manufacturing/Casimir2026-Kouw.pdf" >
+    Poster</a>
+
+
+    </div>
+    
+
+  </div>
+  <div class="ml-3">
+    
+    
+  </div>
+</div>
+
+  
+    
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+  
+
+
+<div class="media stream-item view-compact">
+  <div class="media-body">
+
+    <div class="section-subheading article-title mb-0 mt-0">
       <a href="/talk/active-inference-for-traffic/" >Active inference for traffic</a>
     </div>
 
@@ -3039,12 +3150,11 @@
   
 
 
+
+
+
+
   
-  
-
-
-
-
 
 
 
@@ -3068,6 +3178,172 @@
 <div class="col-12 col-lg-8">
 
   
+
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<div class="media stream-item view-compact">
+  <div class="media-body">
+
+    <div class="section-subheading article-title mb-0 mt-0">
+      <a href="/teaching/tue-5lsp0/" >TU/e 5LSP0</a>
+    </div>
+
+    
+    <a href="/teaching/tue-5lsp0/"  class="summary-link">
+      <div class="article-style">
+        <strong>Artificial Intelligence for Semiconductors</strong>: a MSc elective course that teaches applying state-of-the-art deep generative models to inverse lithography and metrology problems.
+      </div>
+    </a>
+    
+
+    <div class="stream-meta article-metadata">
+
+      
+
+      
+        
+
+
+<div class="article-metadata">
+
+  
+  
+
+  
+  <span class="article-date">
+    
+    
+      
+          Last updated on
+      
+    
+    Nov 27, 2026
+  </span>
+  
+
+  
+
+  
+
+  
+  
+  
+  
+
+  
+  
+
+</div>
+
+      
+    </div>
+
+    
+
+  </div>
+  <div class="ml-3">
+    
+    
+  </div>
+</div>
+
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<div class="media stream-item view-compact">
+  <div class="media-body">
+
+    <div class="section-subheading article-title mb-0 mt-0">
+      <a href="/teaching/tue-5ezc0/" >TU/e 5EZC0</a>
+    </div>
+
+    
+    <a href="/teaching/tue-5ezc0/"  class="summary-link">
+      <div class="article-style">
+        <strong>Math 3 - Probability &amp; Statistics</strong>: An electrical engineering BSc course that covers the basics of probability theory, probability distributions, estimators and stochastic processes.
+      </div>
+    </a>
+    
+
+    <div class="stream-meta article-metadata">
+
+      
+
+      
+        
+
+
+<div class="article-metadata">
+
+  
+  
+
+  
+  <span class="article-date">
+    
+    
+      
+    
+    Jan 4, 2025
+  </span>
+  
+
+  
+
+  
+
+  
+  
+  
+  
+
+  
+  
+
+</div>
+
+      
+    </div>
+
+    
+
+  </div>
+  <div class="ml-3">
+    
+    
+  </div>
+</div>
 
   
     
@@ -3137,10 +3413,6 @@
   
 
   
-  
-  <span class="middot-divider"></span>
-  <span class="article-categories">
-    <i class="fas fa-folder mr-1"></i></span>
   
 
 </div>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Semiconductor-Manufacturing | Wouter M. Kouw</title>
+    <link>https://wmkouw.github.io/tag/semiconductor-manufacturing/</link>
+      <atom:link href="https://wmkouw.github.io/tag/semiconductor-manufacturing/index.xml" rel="self" type="application/rss+xml" />
+    <description>Semiconductor-Manufacturing</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://wmkouw.github.io/media/icon_hu_3493f95431143977.png</url>
+      <title>Semiconductor-Manufacturing</title>
+      <link>https://wmkouw.github.io/tag/semiconductor-manufacturing/</link>
+    </image>
+    
+    <item>
+      <title>TU/e 5LSP0</title>
+      <link>https://wmkouw.github.io/teaching/tue-5lsp0/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://wmkouw.github.io/teaching/tue-5lsp0/</guid>
+      <description>&lt;p&gt;5LSP0 Artificial Intelligence for Semiconductors is a specialization elective in the Electrical Engineering and Artificial Intelligence &amp;amp; Engineering Systems Master programmes of TU Eindhoven. It runs in the fourth quartile, starting in 2026-2027.&lt;/p&gt;
+&lt;p&gt;Lithography and metrology are the backbone of modern chip fabrication, and the semiconductor industry increasingly turns to AI to make these steps more accurate and faster. In this course, students take their machine learning skills beyond academic examples and apply state-of-the-art probabilistic machine learning to real challenges from semiconductor manufacturing. The student will learn about:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Advanced probabilistic machine learning (variational inference, normalizing flows, energy-based models, denoising diffusion models).&lt;/li&gt;
+&lt;li&gt;Estimation and system identification problems in lithography and metrology, in particular inverse problems such as inferring the best mask for a target wafer feature (inverse lithography) or inferring overlay error from sparse wafer measurements (inverse metrology).&lt;/li&gt;
+&lt;li&gt;Applying deep generative models to these inverse problems, from simplified versions to more realistic ones with larger images, drifts between wafers, or more target features.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In the second half of the course, students work in groups on a programming assignment, where they apply new models from recent research articles to an inverse lithography or metrology problem. Prior knowledge of &lt;a href=&#34;../tue-5ssd0/&#34;&gt;5SSD0 Bayesian Machine Learning &amp;amp; Information Processing&lt;/a&gt; and of either 5LSH0 Computer vision AI and 3D data analysis or 5LSM0 Neural networks for computer vision is recommended.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
