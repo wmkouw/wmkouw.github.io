@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: November 27, 2026 --><html lang="en-us" >
+<!-- Last Published: November 29, 2026 --><html lang="en-us" >
 
 
 <head>
@@ -237,7 +237,7 @@
   
   
   
-  <link rel="stylesheet" href="/css/wowchemy.815346f1b615ea8dfe0d29c44322e069.css" />
+  <link rel="stylesheet" href="/css/wowchemy.d1757648d535d87b50efe37bc7751a42.css" />
 
   
   
@@ -1155,16 +1155,16 @@
       <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
       <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.2v11.6c0 .6.7 1 1.2.6l9-5.8c.5-.3.5-1 0-1.3l-9-5.8C4.7 1.2 4 1.6 4 2.2z"/></svg>
     </button>
-    <div class="explainer-progress" aria-hidden="true"><span></span></div>
+    <div class="explainer-progress" role="slider" tabindex="0" aria-label="Position in this chapter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
   </div>
   <ol class="explainer-captions">
     <li data-caption="0"><strong>Probabilistic models.</strong> A probabilistic model expresses beliefs about hidden quantities as probability distributions. Each observation reweights the belief through Bayes' rule, and today's posterior becomes tomorrow's prior.</li>
     <li data-caption="1"><strong>Message passing on factor graphs.</strong> A factor graph splits a large model into small local pieces. Inference becomes local computation: observations, control inputs u<sub>t</sub> and the parameter prior send messages into the graph, messages sweep forward and backward along the edges, and every belief is the product of the messages that meet on its edge. Beyond the present (dashed line) there are no observations yet: a prior on the future controls u<sub>t+1</sub>, … lets the forward messages predict where a plan leads, over as many steps as the planning horizon. The same messages then flow up to the shared parameters θ, so the model learns while it infers.</li>
-    <li data-caption="2"><strong>Active inference agents.</strong> An agent closes the loop with its world. It infers where it is, imagines the consequences of candidate plans u<sub>t+1</sub>, u<sub>t+2</sub>, … in every direction (the fan of lines) and scores each plan with its expected free energy G(u<sub>t+1,…</sub>): a trade-off between goal-seeking (getting closer to the goal) and information-seeking (finding out what is going on). In the spider chart, each spoke points the way one plan goes and its length is that plan's G. The agent executes the plan with the shortest spoke (lowest G). Colours follow the factor graph: controls in red, observations in green, beliefs in purple. Here it first seeks out an informative landmark before heading to the goal.</li>
-    <li data-caption="3"><strong>Deployed on mobile robots.</strong> The same loop runs onboard a legged robot in a messier world. Ahead of it, the dashed line and widening band show its predicted path and how uncertain that prediction becomes further into the future. On slippery ground its uncertainty grows and it slows down, when landmarks come into view it regains confidence, and when a pedestrian crosses its path it yields and replans.</li>
+    <li data-caption="2"><strong>Active inference agents.</strong> An agent closes the loop with its world. It infers where it is, imagines the consequences of candidate plans u<sub>t+1</sub>, u<sub>t+2</sub>, … in every direction (the fan of lines) and scores each plan with its expected free energy G(u<sub>t+1,…</sub>). It is a trade-off between goal-seeking (getting closer to the goal) and information-seeking (finding out what is going on). In the spider chart, each spoke points the way one plan goes and its length is that plan's G. The agent executes the plan with the shortest spoke (lowest G). Colours follow the factor graph: controls in red, observations in green, beliefs in purple. Here it first seeks out an informative landmark before heading to the goal.</li>
+    <li data-caption="3"><strong>Deployed on mobile robots.</strong> The same loop runs onboard a legged robot in a messier world. Ahead of it, the dashed line and widening band show its predicted path and how uncertain that prediction becomes further into the future (the panel in the corner shows its beliefs and what it is thinking). A fallen log blocks the gap between two rocks. Going around is a long detour (grey dashed line), so the robot decides to test whether the log is fixed or movable. It lifts a front leg, rests it on the log and pushes gently to find out (information-seeking). The log gives way: the robot now believes logs can be moved, pushes it aside and walks through. The second log it recognises straight away and pushes aside without testing. On slippery ground its uncertainty grows and it slows down, when landmarks come into view it regains confidence, and when a pedestrian crosses its path it yields and replans.</li>
   </ol>
 </figure>
-<script src="/js/explainer.min.cf4b247ef38cb9252bd830bf9ea3da32c46e677efd83e7abf0023acb446a1982.js" integrity="sha256-z0skfvOMuSUr2DC/nqPaMsRuZ379g&#43;er8AI6y0RqGYI=" defer></script>
+<script src="/js/explainer.min.f93913f8706600800fe620f9509579c24b1a3eb813b8fba0f785242c80da8a08.js" integrity="sha256-&#43;TkT&#43;HBmAIAP5iD5UJV5wksaPrgTuPug94UkLIDaigg=" defer></script>
 
 
   </div>

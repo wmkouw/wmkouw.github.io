@@ -9848,15 +9848,51 @@ div.chart {
 
 .explainer-progress {
   flex: 1;
-  height: 4px;
-  border-radius: 2px;
-  background: var(--explainer-line);
-  overflow: hidden; }
+  position: relative;
+  height: 18px;
+  cursor: pointer;
+  touch-action: none;
+  border-radius: 4px; }
+  .explainer-progress::before,
   .explainer-progress span {
-    display: block;
-    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 7px;
+    height: 4px;
+    border-radius: 2px; }
+  .explainer-progress::before {
+    content: "";
+    right: 0;
+    background: var(--explainer-line);
+    transition: top 0.15s, height 0.15s; }
+  .explainer-progress span {
     width: 0;
-    background: var(--explainer-accent); }
+    background: var(--explainer-accent);
+    transition: top 0.15s, height 0.15s; }
+    .explainer-progress span::after {
+      content: "";
+      position: absolute;
+      right: -6px;
+      top: 50%;
+      width: 12px;
+      height: 12px;
+      margin-top: -6px;
+      border-radius: 50%;
+      background: var(--explainer-accent);
+      transform: scale(0);
+      transition: transform 0.15s; }
+  .explainer-progress:hover::before,
+  .explainer-progress:hover span, .explainer-progress:focus-visible::before,
+  .explainer-progress:focus-visible span, .explainer-progress.is-scrubbing::before,
+  .explainer-progress.is-scrubbing span {
+    top: 6px;
+    height: 6px;
+    border-radius: 3px; }
+  .explainer-progress:hover span::after, .explainer-progress:focus-visible span::after, .explainer-progress.is-scrubbing span::after {
+    transform: scale(1); }
+  .explainer-progress:focus-visible {
+    outline: 2px solid var(--explainer-accent);
+    outline-offset: 2px; }
 
 .explainer-captions {
   font-size: 0.9rem;
