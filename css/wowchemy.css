@@ -9899,3 +9899,33 @@ div.chart {
   color: var(--explainer-muted); }
   .explainer-captions strong {
     color: var(--explainer-accent); }
+
+.view-project-row {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto 2rem; }
+  .view-project-row .project-row-text {
+    flex: 1;
+    min-width: 0; }
+  .view-project-row .article-title {
+    font-size: 1.2rem; }
+  .view-project-row .article-style {
+    font-size: 0.8rem; }
+  .view-project-row .project-row-thumb {
+    flex: 0 0 240px; }
+  .view-project-row img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: contain; }
+  @media screen and (max-width: 768px) {
+    .view-project-row {
+      gap: 1rem; }
+      .view-project-row .project-row-thumb {
+        flex-basis: 120px; }
+      .view-project-row img {
+        height: 80px; } }
+.universal-wrapper > .view-project-row {
+  margin-left: 0; }

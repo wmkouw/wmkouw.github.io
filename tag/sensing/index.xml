@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sensing | Wouter M. Kouw</title>
+    <link>https://wmkouw.github.io/tag/sensing/</link>
+      <atom:link href="https://wmkouw.github.io/tag/sensing/index.xml" rel="self" type="application/rss+xml" />
+    <description>Sensing</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://wmkouw.github.io/media/icon_hu_3493f95431143977.png</url>
+      <title>Sensing</title>
+      <link>https://wmkouw.github.io/tag/sensing/</link>
+    </image>
+    
+    <item>
+      <title>LEXICON</title>
+      <link>https://wmkouw.github.io/project/lexicon/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://wmkouw.github.io/project/lexicon/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;LEXICON (Low-Energy eXecution of Inference on COmposable Nodes) develops a library of hardware building blocks for computing with probabilities, and demonstrates them in one of the most power-constrained devices around: the hearing aid.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  id=&#34;figure-figure-1-artists-impression-of-lexicon-five-probabilistic-building-blocks-connect-a-hearing-aid-to-the-microelectronics-that-run-its-inference&#34;&gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Figure 1. Artist&amp;#39;s impression of LEXICON: five probabilistic building blocks connect a hearing aid to the microelectronics that run its inference.&#34; srcset=&#34;
+               /project/lexicon/LEXICON-context-image-no-probes_hu_4f3a114698ac76de.webp 400w,
+               /project/lexicon/LEXICON-context-image-no-probes_hu_1653856eabaeabcf.webp 760w,
+               /project/lexicon/LEXICON-context-image-no-probes_hu_b8e2d9f78f26c851.webp 1200w&#34;
+               src=&#34;https://wmkouw.github.io/project/lexicon/LEXICON-context-image-no-probes_hu_4f3a114698ac76de.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;428&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;figcaption&gt;
+      Figure 1. Artist&amp;rsquo;s impression of LEXICON: five probabilistic building blocks connect a hearing aid to the microelectronics that run its inference.
+    &lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Challenge&lt;/strong&gt;. Digital chips are designed from standard cells: adders, multipliers, registers and memories with known area, timing and power, which can be composed without re-deriving anything. There is no comparable shelf for computation under uncertainty. That absence hurts in edge and wearable devices, where sensors are noisy, environments change, and a useful answer is not just a number but a number with a calibrated confidence. Deterministic accelerators, such as those for neural networks, are fast but discard that confidence. Sampling-based Bayesian methods retain it, but their run time depends on the data, which makes real-time guarantees difficult.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Solution framework&lt;/strong&gt;: composable probabilistic primitives. In &lt;a href=&#34;https://wmkouw.github.io/publication/composing-ffg/&#34;&gt;recent work&lt;/a&gt;, we showed that five factor graph primitives (a soft-dot product, an equality, an exponential, a Gamma and a Gaussian node) can be composed into larger probabilistic models while inference remains closed-form, without sampling. For hardware, this has attractive consequences:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Predictable latency&lt;/strong&gt;: each update is a fixed computation, so its worst-case timing is known at design time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Little data movement&lt;/strong&gt;: blocks exchange only two numbers per message, such as a mean and a precision.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Local communication&lt;/strong&gt;: blocks only talk to their neighbours, which maps naturally onto a tiled chip architecture.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Energy proportional to information&lt;/strong&gt;: messages carry their own precision, so updates that would not change the answer can be skipped.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  id=&#34;figure-figure-2-lexicon-overview-top-five-probabilistic-blocks-extend-todays-digital-library-bottom-a-hearing-aid-receives-speech-and-other-sounds-in-an-acoustic-scene-while-the-wearers-head-moves-its-inference-problem-is-expressed-as-a-factor-graph-whose-nodes-map-onto-tiles-in-microelectronics&#34;&gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Figure 2. LEXICON overview. Top: five probabilistic blocks extend today&amp;#39;s digital library. Bottom: a hearing aid receives speech and other sounds in an acoustic scene while the wearer&amp;#39;s head moves. Its inference problem is expressed as a factor graph, whose nodes map onto tiles in microelectronics.&#34; srcset=&#34;
+               /project/lexicon/LEXICON-overview_hu_2ee103d297b52205.webp 400w,
+               /project/lexicon/LEXICON-overview_hu_6c40628c6886614f.webp 760w,
+               /project/lexicon/LEXICON-overview_hu_ea52cfc7eb1dc3e2.webp 1200w&#34;
+               src=&#34;https://wmkouw.github.io/project/lexicon/LEXICON-overview_hu_2ee103d297b52205.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;347&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;figcaption&gt;
+      Figure 2. LEXICON overview. Top: five probabilistic blocks extend today&amp;rsquo;s digital library. Bottom: a hearing aid receives speech and other sounds in an acoustic scene while the wearer&amp;rsquo;s head moves. Its inference problem is expressed as a factor graph, whose nodes map onto tiles in microelectronics.
+    &lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Implementation&lt;/strong&gt;. The project has two interacting lines of research:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;em&gt;From theory to microarchitecture&lt;/em&gt;. We study how the primitives behave in low-precision, fixed-point arithmetic, design and verify their digital implementation, and characterise their area, timing and energy use. The aim is to predict the cost of a composed model from the cost of its parts.&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Inference for hearing instruments&lt;/em&gt;. We build probabilistic models that track sound sources, infer which talker the wearer intends to listen to, and steer a beamformer accordingly (Figure 2). These will be demonstrated in real time on embedded hardware.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Hearing aids are a demanding proving ground: the full digital processing chain must run continuously on roughly one milliwatt. But the building blocks are not specific to audio. The same library could serve sensor fusion, localisation and condition monitoring in other devices that must reason about a noisy world on a fixed energy budget.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Collaboration&lt;/strong&gt;. LEXICON is a collaboration between the Signal Processing Systems group at TU Eindhoven and GN Hearing, within the PPS Innovation Scheme of TKI HTSM. The project is led by dr. Wouter Kouw, together with prof. Bert de Vries and prof. Ronald Aarts (TU/e), and co-supervised by dr. Luca Fiorio and dr. Tanya Ignatenko (GN Hearing). The inference methods build on &lt;a href=&#34;https://rxinfer.com&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RxInfer&lt;/a&gt;, the open-source toolbox developed at &lt;a href=&#34;https://biaslab.org&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BIASlab&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>DELTAS</title>
+      <link>https://wmkouw.github.io/project/deltas/</link>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://wmkouw.github.io/project/deltas/</guid>
+      <description>&lt;p&gt;A collaboration between ASML B.V. and the Signal Processing Systems group, focusing on deep generative models for lithography and metrology. The project is headed by dr. Ruud van Sloun (TU/e) and dr. Alexandru Onose (ASML), and executed by Esther van Pelt. Dr. Harm Belt (TU/e + ASML) and dr. Wouter Kouw (TU/e) assist in supervision.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>CONTACT-AI</title>
+      <link>https://wmkouw.github.io/project/contact-ai/</link>
+      <pubDate>Fri, 20 Dec 2024 00:00:00 +0000</pubDate>
+      <guid>https://wmkouw.github.io/project/contact-ai/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Challenge&lt;/strong&gt;. The International Labour Organisation reports over 300 million work-related accidents and diseases per year, with nearly 3 million being fatal (&lt;a href=&#34;https://www.ilo.org/resource/news/nearly-3-million-people-die-work-related-accidents-and-diseases&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ILO report&lt;/a&gt;). Embodied Artificially Intelligent (EAI) agents can reduce this drastically, by for example
+inspecting construction sites or transporting cargo through hazardous areas. However, autonomously navigating unknown environments is difficult and requires adaptive decision-making. Suppose the agent detects a visually ambiguous obstacle: is it a crate that can be pushed away? Or a fence that needs to be navigated around? Rule-based algorithms and task-priority controllers could yield unsafe situations, while reinforcement learning (RL) requires enormous amounts of trial-and-error, potentially breaking the robot during training. The challenge is to design an EAI agent that cautiously and efficiently explores using multiple sensory modalities to find the best path through unknown terrain.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  id=&#34;figure-figure-1-upon-detection-of-an-obstacle-external-uncertainty-vision-increases-this-uncertainty-will-be-transferred-to-internal-uncertainty-kinematic-the-agent-then-minimizes-kinematic-uncertainty-by-making-contact-with-the-obstacle&#34;&gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Figure 1. Upon detection of an obstacle, external uncertainty (vision) increases. This uncertainty will be transferred to internal uncertainty (kinematic). The agent then minimizes kinematic uncertainty by making contact with the obstacle.&#34; srcset=&#34;
+               /project/contact-ai/CONTACTAI-uncertainty_hu_aa1fb78792f0157c.webp 400w,
+               /project/contact-ai/CONTACTAI-uncertainty_hu_5b9cd3c9158773.webp 760w,
+               /project/contact-ai/CONTACTAI-uncertainty_hu_78339a0e226d3c65.webp 1200w&#34;
+               src=&#34;https://wmkouw.github.io/project/contact-ai/CONTACTAI-uncertainty_hu_aa1fb78792f0157c.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;144&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;figcaption&gt;
+      Figure 1. Upon detection of an obstacle, external uncertainty (vision) increases. This uncertainty will be transferred to internal uncertainty (kinematic). The agent then minimizes kinematic uncertainty by making contact with the obstacle.
+    &lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Solution framework&lt;/strong&gt;: brain-inspired multi-modal switching dynamics. We believe an agent should use touch for exploration when vision cannot resolve ambiguity in its environment (Figure 1). Mechanically, we envision an agent that transfers visual uncertainty about the external world (what is this obstacle in front of me?) to kinematic uncertainty internally (what will happen if I move my leg?), and then reacts with actions that minimize uncertainty (e.g., gently push object with leg). To create such an agent, we take inspiration from natural embodied intelligence and computational neuroscience, specifically Active Inference. An active inference agent operates on beliefs (probability distributions over unknown variables) and updates these using variational Bayesian inference when new data is observed. Using quantified uncertainty, actions are balanced between exploration (maximizing information gain during data acquisition) and exploitation (reaching a goal). It has been demonstrated to be a powerful framework for planning and navigation. Uncertainty also leads to caution: slow careful movements when uncertainty is high and rapid targeted movements when uncertainty is low.&lt;/p&gt;
+&lt;p&gt;We propose to design an active inference agent for a quadrupedal robot that incorporates visual perception, planning, decision-making and sensorimotor control (Figure 2). The active inference module learns two sets of dynamics: loco-motion and loco-manipulation. Visual perception is passed as a belief, expressed in terms of a factorized probability distribution, to the active inference module. Visual uncertainty is merged with the uncertainty in the loco-manipulation dynamics, akin to sensor fusion. When that uncertainty becomes large, the agent favours actions that minimize it in the future, such as manipulating the unknown object with its leg. Since the initial uncertainty will be high, the agent will make contact cautiously. Uncertainty shrinks with contact and a stronger action, such as pushing the object away, will be chosen, leading to a potentially improved locomotion path. In summary, the proposed active inference agent will use multiple modalities (vision, touch) to cautiously resolve ambiguity in the world and navigate the environment more robustly.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  id=&#34;figure-figure-2-active-inference-agent-overview-vision-based-uncertainty-about-the-world-affects-kinematic-uncertainty-and-triggers-a-switch-to-loco-manipulation-exploring-the-world-through-cautious-touch-planning-implemented-as-message-passing-on-a-forney-style-factor-graph-edges-are-random-variables-nodes-are-operations-of-switching-autoregressive-models&#34;&gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Figure 2. Active inference agent overview. Vision-based uncertainty about the world affects kinematic uncertainty and triggers a switch to loco-manipulation, exploring the world through cautious touch. Planning implemented as message passing on a Forney-style factor graph (edges are random variables, nodes are operations) of switching autoregressive models.&#34; srcset=&#34;
+               /project/contact-ai/CONTACTAI-system_hu_1df3f7d955e6d736.webp 400w,
+               /project/contact-ai/CONTACTAI-system_hu_51bbad27c587c7c9.webp 760w,
+               /project/contact-ai/CONTACTAI-system_hu_ccb81e414b87f5be.webp 1200w&#34;
+               src=&#34;https://wmkouw.github.io/project/contact-ai/CONTACTAI-system_hu_1df3f7d955e6d736.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;221&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;figcaption&gt;
+      Figure 2. Active inference agent overview. Vision-based uncertainty about the world affects kinematic uncertainty and triggers a switch to loco-manipulation, exploring the world through cautious touch. Planning implemented as message passing on a Forney-style factor graph (edges are random variables, nodes are operations) of switching autoregressive models.
+    &lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Implementation&lt;/strong&gt;. The agent will have a vision, a control and a decision-making module (Figure 2). The vision module runs a simultaneous localization and mapping algorithm as well as rudimentary object detection. The planning and navigation module will switch between locomotion and loco-manipulation. During locomotion, it generates targets for a gait controller and guides the robot along the planned path. During loco-manipulation, it plans a series of cautious contact-rich policies that maximize information gain on the object and whether it can be pushed away. We will use switching autoregressive models, that are explainable in terms of the effect of input sources on output prediction, and for which information gain can be calculated analytically. Computations are distributed by means of reactive message passing on a Forney-style factor graph. This ensures computation cost is small enough to run in-situ (e.g., Raspberry Pi + NVIDIA Jetson) on a low-cost quadrupedal robot platform (e.g., Petoi Bittle), which we aim to demonstrate as proof-of-concept.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

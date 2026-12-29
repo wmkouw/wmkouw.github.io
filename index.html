@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: November 29, 2026 --><html lang="en-us" >
+<!-- Last Published: December 29, 2026 --><html lang="en-us" >
 
 
 <head>
@@ -237,7 +237,7 @@
   
   
   
-  <link rel="stylesheet" href="/css/wowchemy.d1757648d535d87b50efe37bc7751a42.css" />
+  <link rel="stylesheet" href="/css/wowchemy.3a6d277d3e71455180bb7bf4667849e6.css" />
 
   
   
@@ -355,7 +355,7 @@
 <meta property="og:description" content="Personal website detailing research and teaching efforts." /><meta property="og:image" content="https://wmkouw.github.io/media/icon_hu_3493f95431143977.png" /><meta property="og:locale" content="en-us" />
 
   
-    <meta property="og:updated_time" content="2026-11-19T09:30:00&#43;00:00" />
+    <meta property="og:updated_time" content="2026-12-22T00:00:00&#43;00:00" />
   
 
 
@@ -1160,11 +1160,11 @@
   <ol class="explainer-captions">
     <li data-caption="0"><strong>Probabilistic models.</strong> A probabilistic model expresses beliefs about hidden quantities as probability distributions. Each observation reweights the belief through Bayes' rule, and today's posterior becomes tomorrow's prior.</li>
     <li data-caption="1"><strong>Message passing on factor graphs.</strong> A factor graph splits a large model into small local pieces. Inference becomes local computation: observations, control inputs u<sub>t</sub> and the parameter prior send messages into the graph, messages sweep forward and backward along the edges, and every belief is the product of the messages that meet on its edge. Beyond the present (dashed line) there are no observations yet: a prior on the future controls u<sub>t+1</sub>, … lets the forward messages predict where a plan leads, over as many steps as the planning horizon. The same messages then flow up to the shared parameters θ, so the model learns while it infers.</li>
-    <li data-caption="2"><strong>Active inference agents.</strong> An agent closes the loop with its world. It infers where it is, imagines the consequences of candidate plans u<sub>t+1</sub>, u<sub>t+2</sub>, … in every direction (the fan of lines) and scores each plan with its expected free energy G(u<sub>t+1,…</sub>). It is a trade-off between goal-seeking (getting closer to the goal) and information-seeking (finding out what is going on). In the spider chart, each spoke points the way one plan goes and its length is that plan's G. The agent executes the plan with the shortest spoke (lowest G). Colours follow the factor graph: controls in red, observations in green, beliefs in purple. Here it first seeks out an informative landmark before heading to the goal.</li>
+    <li data-caption="2"><strong>Active inference agents.</strong> An agent closes the loop with its world. It infers where it is, imagines the consequences of candidate plans u<sub>t+1</sub>, u<sub>t+2</sub>, … in every direction (the fan of lines) and scores each plan with its expected free energy G(u<sub>t+1,…</sub>). It is a trade-off between goal-seeking (getting closer to the goal) and information-seeking (finding out what is going on). In the spider chart, each spoke points the way one plan goes and its length is that plan's G. The agent executes the plan with the shortest spoke (lowest G). Colours follow the factor graph: controls in orange, observations in light blue, beliefs in indigo. Here it first seeks out an informative landmark before heading to the goal.</li>
     <li data-caption="3"><strong>Deployed on mobile robots.</strong> The same loop runs onboard a legged robot in a messier world. Ahead of it, the dashed line and widening band show its predicted path and how uncertain that prediction becomes further into the future (the panel in the corner shows its beliefs and what it is thinking). A fallen log blocks the gap between two rocks. Going around is a long detour (grey dashed line), so the robot decides to test whether the log is fixed or movable. It lifts a front leg, rests it on the log and pushes gently to find out (information-seeking). The log gives way: the robot now believes logs can be moved, pushes it aside and walks through. The second log it recognises straight away and pushes aside without testing. On slippery ground its uncertainty grows and it slows down, when landmarks come into view it regains confidence, and when a pedestrian crosses its path it yields and replans.</li>
   </ol>
 </figure>
-<script src="/js/explainer.min.f93913f8706600800fe620f9509579c24b1a3eb813b8fba0f785242c80da8a08.js" integrity="sha256-&#43;TkT&#43;HBmAIAP5iD5UJV5wksaPrgTuPug94UkLIDaigg=" defer></script>
+<script src="/js/explainer.min.6541e153f78632bbbabea87b0c59b29331b5480ff4314f64cfba91e1788edcdb.js" integrity="sha256-ZUHhU/eGMru6vqh7DFmykzG1SA/0MU9kz7qR4XiO3Ns=" defer></script>
 
 
   </div>
@@ -1249,10 +1249,10 @@
   <div class="container">
 
   
-    <div class="row  justify-content-center">
+    <div class="row  ">
     
       
-        <div class="section-heading col-12 mb-3 text-center">
+        <div class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
           <h1 class="mb-0">Projects</h1>
           
         </div>
@@ -1273,7 +1273,7 @@
 
 
 
-<div class="col-12 ">
+<div class="col-12 col-lg-8">
 
   
 
@@ -1297,7 +1297,7 @@
     
     <div class="project-toolbar">
       <div class="project-filters">
-        <div class="btn-toolbar d-flex justify-content-center">
+        <div class="btn-toolbar ">
           <div class="btn-group flex-wrap">
             
               
@@ -1335,6 +1335,15 @@
                 
               
               <a href="#" data-filter=".js-id-control" class="btn btn-primary btn-lg">Control</a>
+            
+              
+              
+              
+                
+                  
+                
+              
+              <a href="#" data-filter=".js-id-sensing" class="btn btn-primary btn-lg">Sensing</a>
             
               
               
@@ -1387,63 +1396,29 @@
     
       
         
-          <div class="col-12 isotope-item js-id-agents js-id-computation">
+          <div class="col-12 isotope-item js-id-computation js-id-sensing js-id-theory">
         
         
 
 
 
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/aimtt/" >AIMTT</a>
-    </div>
-
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/lexicon/">LEXICON</a></div>
     
-    <a href="/project/aimtt/"  class="summary-link">
-      <div class="article-style">
-        AiMTT aims to cultivate a highly skilled and diverse AI talent pool equipped to address the opportunities and challenges of AI in mobility, transport, and logistics. By combining real-world case studies with knowledge development, this initiative fosters deep expertise in the field.
-      </div>
+    <a href="/project/lexicon/" class="summary-link">
+      <div class="article-style">LEXICON develops a library of composable, low-energy hardware building blocks for probabilistic inference, so that edge devices such as hearing aids can compute with calibrated uncertainty in real time.</div>
     </a>
     
-
-    <div class="stream-meta article-metadata">
-
-      
-
-      
-    </div>
-
-    
-
   </div>
-  <div class="ml-3">
+  
     
     
-      
-      
-      <a href="/project/aimtt/" >
-        <img src="/project/aimtt/featured_hu_2d87e39f2c12e43e.webp" height="100" width="150"
-            alt="AIMTT" loading="lazy">
-      </a>
-    
-  </div>
+    <a href="/project/lexicon/" class="project-row-thumb">
+      <img src="/project/lexicon/featured_hu_6a9c2e52ccfc501b.webp" height="320" width="480"
+          alt="LEXICON" loading="lazy">
+    </a>
+  
 </div>
 
       </div>
@@ -1456,120 +1431,81 @@
 
 
 
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/deltas/" >DELTAS</a>
-    </div>
-
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/aimtt/">AiMTT</a></div>
     
-    <a href="/project/deltas/"  class="summary-link">
-      <div class="article-style">
-        Deep Learning for Inverse Lithography and SEM Inspection is a collaboration between ASML B.V. and the Signal Processing Systems group, focusing on deep generative models for lithography and metrology.
-      </div>
+    <a href="/project/aimtt/" class="summary-link">
+      <div class="article-style">AiMTT aims to cultivate a highly skilled and diverse AI talent pool equipped to address the opportunities and challenges of AI in mobility, transport, and logistics. By combining real-world case studies with knowledge development, this initiative fosters deep expertise in the field.</div>
     </a>
     
-
-    <div class="stream-meta article-metadata">
-
-      
-
-      
-    </div>
-
-    
-
   </div>
-  <div class="ml-3">
+  
     
     
-      
-      
-      <a href="/project/deltas/" >
-        <img src="/project/deltas/featured_hu_6f2b81902bed8fe8.webp" height="100" width="150"
-            alt="DELTAS" loading="lazy">
-      </a>
-    
-  </div>
+    <a href="/project/aimtt/" class="project-row-thumb">
+      <img src="/project/aimtt/featured_hu_28189bc7cf568f6.webp" height="320" width="480"
+          alt="AiMTT" loading="lazy">
+    </a>
+  
 </div>
 
       </div>
     
       
         
-          <div class="col-12 isotope-item js-id-agents js-id-robots">
+          <div class="col-12 isotope-item js-id-agents js-id-sensing">
         
         
 
 
 
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/contact-ai/" >CONTACT-AI</a>
-    </div>
-
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/deltas/">DELTAS</a></div>
     
-    <a href="/project/contact-ai/"  class="summary-link">
-      <div class="article-style">
-        CONTACT-AI aims to transform legged robots into contact-rich explorers, where legs are used to walk but also to cautiously manipulate the environment to resolve ambiguities in visual perception and navigate unknown terrain.
-      </div>
+    <a href="/project/deltas/" class="summary-link">
+      <div class="article-style">Deep Learning for Inverse Lithography and SEM Inspection is a collaboration between ASML B.V. and the Signal Processing Systems group, focusing on deep generative models for lithography and metrology.</div>
     </a>
     
-
-    <div class="stream-meta article-metadata">
-
-      
-
-      
-    </div>
-
-    
-
   </div>
-  <div class="ml-3">
+  
     
     
+    <a href="/project/deltas/" class="project-row-thumb">
+      <img src="/project/deltas/featured_hu_abaff38f30873161.webp" height="320" width="480"
+          alt="DELTAS" loading="lazy">
+    </a>
+  
+</div>
+
+      </div>
+    
       
-      
-      <a href="/project/contact-ai/" >
-        <img src="/project/contact-ai/featured_hu_3e3552ba3340c46a.webp" height="103" width="150"
-            alt="CONTACT-AI" loading="lazy">
-      </a>
+        
+          <div class="col-12 isotope-item js-id-agents js-id-robots js-id-sensing">
+        
+        
+
+
+
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/contact-ai/">CONTACT-AI</a></div>
+    
+    <a href="/project/contact-ai/" class="summary-link">
+      <div class="article-style">CONTACT-AI aims to transform legged robots into contact-rich explorers, where legs are used to walk but also to cautiously manipulate the environment to resolve ambiguities in visual perception and navigate unknown terrain.</div>
+    </a>
     
   </div>
+  
+    
+    
+    <a href="/project/contact-ai/" class="project-row-thumb">
+      <img src="/project/contact-ai/featured_hu_6672efbc16cc039b.webp" height="329" width="480"
+          alt="CONTACT-AI" loading="lazy">
+    </a>
+  
 </div>
 
       </div>
@@ -1582,57 +1518,23 @@
 
 
 
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/fep-quad/" >FEPQuad</a>
-    </div>
-
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/fep-quad/">FEPQuad</a></div>
     
-    <a href="/project/fep-quad/"  class="summary-link">
-      <div class="article-style">
-        Design of an intelligent autonomous system for quadrupedal robot locomotion using Active Inference (AIF). AIF is a neuroscience-based framework of perception and action, and could bring us closer to how animals learn to walk.
-      </div>
+    <a href="/project/fep-quad/" class="summary-link">
+      <div class="article-style">Design of an intelligent autonomous system for quadrupedal robot locomotion using Active Inference (AIF). AIF is a neuroscience-based framework of perception and action, and could bring us closer to how animals learn to walk.</div>
     </a>
     
-
-    <div class="stream-meta article-metadata">
-
-      
-
-      
-    </div>
-
-    
-
   </div>
-  <div class="ml-3">
+  
     
     
-      
-      
-      <a href="/project/fep-quad/" >
-        <img src="/project/fep-quad/featured_hu_7d54b12dc663465.webp" height="88" width="150"
-            alt="FEPQuad" loading="lazy">
-      </a>
-    
-  </div>
+    <a href="/project/fep-quad/" class="project-row-thumb">
+      <img src="/project/fep-quad/featured_hu_2acbc0855ae40419.webp" height="280" width="480"
+          alt="FEPQuad" loading="lazy">
+    </a>
+  
 </div>
 
       </div>
@@ -1645,57 +1547,23 @@
 
 
 
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/bayesbrain/" >BayesBrain</a>
-    </div>
-
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/bayesbrain/">BayesBrain</a></div>
     
-    <a href="/project/bayesbrain/"  class="summary-link">
-      <div class="article-style">
-        Computation in biological brain tissue consumes several orders of magnitude less power than silicon-based systems. Motivated by this fact, this project aims to develop the world’s first hybrid neuro-in-silico Artificial Intelligence (AI) computer.
-      </div>
+    <a href="/project/bayesbrain/" class="summary-link">
+      <div class="article-style">Computation in biological brain tissue consumes several orders of magnitude less power than silicon-based systems. Motivated by this fact, this project aims to develop the world’s first hybrid neuro-in-silico Artificial Intelligence (AI) computer.</div>
     </a>
     
-
-    <div class="stream-meta article-metadata">
-
-      
-
-      
-    </div>
-
-    
-
   </div>
-  <div class="ml-3">
+  
     
     
-      
-      
-      <a href="/project/bayesbrain/" >
-        <img src="/project/bayesbrain/featured_hu_d6bac10147be42bf.webp" height="100" width="150"
-            alt="BayesBrain" loading="lazy">
-      </a>
-    
-  </div>
+    <a href="/project/bayesbrain/" class="project-row-thumb">
+      <img src="/project/bayesbrain/featured_hu_2c6727b0d7b1f854.webp" height="320" width="480"
+          alt="BayesBrain" loading="lazy">
+    </a>
+  
 </div>
 
       </div>
@@ -1708,57 +1576,23 @@
 
 
 
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/seqdais/" >SeqDAIS</a>
-    </div>
-
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/seqdais/">SeqDAIS</a></div>
     
-    <a href="/project/seqdais/"  class="summary-link">
-      <div class="article-style">
-        Sequential Domain Adaptive Intelligent Systems focuses on domain-adaptative classification over an ordered sequence of biased samples. An example of such a sequence is medical data from hospital along a geographic path.
-      </div>
+    <a href="/project/seqdais/" class="summary-link">
+      <div class="article-style">Sequential Domain Adaptive Intelligent Systems focuses on domain-adaptative classification over an ordered sequence of biased samples. An example of such a sequence is medical data from hospital along a geographic path.</div>
     </a>
     
-
-    <div class="stream-meta article-metadata">
-
-      
-
-      
-    </div>
-
-    
-
   </div>
-  <div class="ml-3">
+  
     
     
-      
-      
-      <a href="/project/seqdais/" >
-        <img src="/project/seqdais/featured_hu_24b400db3e0a86a.webp" height="100" width="150"
-            alt="SeqDAIS" loading="lazy">
-      </a>
-    
-  </div>
+    <a href="/project/seqdais/" class="project-row-thumb">
+      <img src="/project/seqdais/featured_hu_98689e9782a64331.webp" height="320" width="480"
+          alt="SeqDAIS" loading="lazy">
+    </a>
+  
 </div>
 
       </div>
@@ -1771,57 +1605,23 @@
 
 
 
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="media stream-item view-compact">
-  <div class="media-body">
-
-    <div class="section-subheading article-title mb-0 mt-0">
-      <a href="/project/dapr/" >DAPR</a>
-    </div>
-
+<div class="view-project-row">
+  <div class="project-row-text">
+    <div class="section-subheading article-title mb-0 mt-0"><a href="/project/dapr/">DAPR</a></div>
     
-    <a href="/project/dapr/"  class="summary-link">
-      <div class="article-style">
-        Domain Adaptive Pattern Recognition explores the limits of generalization for a special case of statistical learning where training data and test data are differently biased samples of some underlying data-generating distribution.
-      </div>
+    <a href="/project/dapr/" class="summary-link">
+      <div class="article-style">Domain Adaptive Pattern Recognition explores the limits of generalization for a special case of statistical learning where training data and test data are differently biased samples of some underlying data-generating distribution.</div>
     </a>
     
-
-    <div class="stream-meta article-metadata">
-
-      
-
-      
-    </div>
-
-    
-
   </div>
-  <div class="ml-3">
+  
     
     
-      
-      
-      <a href="/project/dapr/" >
-        <img src="/project/dapr/featured_hu_c079d1fdc668ae3d.webp" height="90" width="150"
-            alt="DAPR" loading="lazy">
-      </a>
-    
-  </div>
+    <a href="/project/dapr/" class="project-row-thumb">
+      <img src="/project/dapr/featured_hu_3740d580aaf39a8c.webp" height="288" width="480"
+          alt="DAPR" loading="lazy">
+    </a>
+  
 </div>
 
       </div>
@@ -1913,7 +1713,7 @@
     
       
         <div class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-          <h1 class="mb-0">Publications</h1>
+          <h1 class="mb-0">Selected Publications</h1>
           
         </div>
       
@@ -1951,6 +1751,8 @@
 
 
 
+
+  
 
 
 
@@ -2058,168 +1860,6 @@
     
 
   <span >
-      Esther Van Pelt</span>, <span >
-      Alexandru Onose</span>, <span >
-      Ruud Van Sloun</span>, <span >
-      Harm Belt</span>, <span class="author-highlighted">
-      Wouter M. Kouw</span>.
-  </div>
-  <div style="font-size:1rem; margin-bottom:0.4rem">
-    <a href="/publication/multimodal-aif-sensing/">Balancing time and precision with active sensor selection and positioning</a>.
-  </div>
-  <div style="font-size:0.85rem"> International Workshop on Active Inference,
-  2026.</div>
-  
-  <div class="btn-links">
-    
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-  
-  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/project/deltas/">
-    Project
-  </a>
-  
-
-
-
-
-
-
-
-
-
-
-
-  </div>
-  
-
-</div>
-
-  
-    
-
-
-<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
-  
-
-  
-
-  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
-    
-
-  <span >
-      Joost Leliveld</span>, <span >
-      Ömür Arslan</span>, <span class="author-highlighted">
-      Wouter M. Kouw</span>.
-  </div>
-  <div style="font-size:1rem; margin-bottom:0.4rem">
-    <a href="/publication/externalnav-gpvis/">Expected free energy planning with learned external-camera measurement reliability</a>.
-  </div>
-  <div style="font-size:0.85rem"> International Workshop on Active Inference,
-  2026.</div>
-  
-
-</div>
-
-  
-    
-
-
-<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
-  
-
-  
-
-  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
-    
-
-  <span >
-      Ajith Anil Meera</span>, <span >
-      Pablo Lanillos</span>, <span class="author-highlighted">
-      Wouter M. Kouw</span>.
-  </div>
-  <div style="font-size:1rem; margin-bottom:0.4rem">
-    <a href="/publication/efe-ipp-robot/">Expected free energy-based informative path planning for robotic mars exploration</a>.
-  </div>
-  <div style="font-size:0.85rem"> International Workshop on Active Inference,
-  2026.</div>
-  
-  <div class="btn-links">
-    
-
-
-
-
-
-
-
-
-  
-    
-  
-
-
-
-<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://arxiv.org/pdf/2608.14466" target="_blank" rel="noopener">
-  PDF
-</a>
-
-
-
-
-
-
-
-  
-  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/project/contact-ai/">
-    Project
-  </a>
-  
-
-
-
-
-
-
-
-
-
-
-
-  </div>
-  
-
-</div>
-
-  
-    
-
-
-<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
-  
-
-  
-
-  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
-    
-
-  <span >
       Wouter Nuijten</span>, <span >
       Albert Podusenko</span>, <span >
       İsmail Şenöz</span>, <span >
@@ -2294,15 +1934,13 @@
     
 
   <span >
-      Sepideh Adamiat</span>, <span >
-      Hongye Wang</span>, <span class="author-highlighted">
-      Wouter M. Kouw</span>, <span >
-      Bert De Vries</span>.
+      Ajith Anil Meera</span>, <span class="author-highlighted">
+      Wouter M. Kouw</span>.
   </div>
   <div style="font-size:1rem; margin-bottom:0.4rem">
-    <a href="/publication/snn-cartpole/">Spike-based belief propagation in nonlinear dynamical systems</a>.
+    <a href="/publication/efe-bo/">Curvature-aware expected free energy as an acquisition function for Bayesian optimization</a>.
   </div>
-  <div style="font-size:0.85rem"> International Conference on Neural Computation Theory and Applications,
+  <div style="font-size:0.85rem"> IEEE Control Systems Letters,
   2026.</div>
   
   <div class="btn-links">
@@ -2316,8 +1954,14 @@
 
 
   
+    
+  
 
 
+
+<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://arxiv.org/pdf/2603.26339" target="_blank" rel="noopener">
+  PDF
+</a>
 
 
 
@@ -2326,7 +1970,7 @@
 
 
   
-  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/project/bayesbrain/">
+  <a class="btn btn-outline-primary btn-page-header btn-sm" href="/project/contact-ai/">
     Project
   </a>
   
@@ -2338,6 +1982,165 @@
 
 
 
+
+
+
+  </div>
+  
+
+</div>
+
+  
+    
+
+
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
+  
+
+  
+
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
+    
+
+  <span >
+      Mykola Lukashchuk</span>, <span >
+      Kyrylo Yemets</span>, <span class="author-highlighted">
+      Wouter M. Kouw</span>, <span >
+      Dmitry Bagaev</span>, <span >
+      İsmail Şenöz</span>, <span >
+      Jeff Beck</span>, <span >
+      Bert De Vries</span>.
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
+    <a href="/publication/composing-ffg/">Composing non-conjugate factor graphs with closed-form variational inference</a>.
+  </div>
+  <div style="font-size:0.85rem"> International Conference on Probabilistic Numerics,
+  2026.</div>
+  
+  <div class="btn-links">
+    
+
+
+
+
+
+
+
+
+  
+    
+  
+
+
+
+<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://arxiv.org/pdf/2605.29467" target="_blank" rel="noopener">
+  PDF
+</a>
+
+
+
+
+  
+  
+    
+  
+<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://github.com/biaslab/PrecisionGatedExperts" target="_blank" rel="noopener">
+  Code
+</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+  
+
+</div>
+
+  
+    
+
+
+<div class="pub-list-item view-citation" style="margin-bottom: 1.5rem; line-height: 1.35">
+  
+
+  
+
+  <div style="font-size:0.85rem; margin-bottom:0.4rem" class="article-metadata li-cite-author">
+    
+
+  <span >
+      Andrew Stirling</span>, <span >
+      Mykola Lukashchuk</span>, <span >
+      Dmitry Bagaev</span>, <span class="author-highlighted">
+      Wouter M. Kouw</span>, <span >
+      James Forbes</span>.
+  </div>
+  <div style="font-size:1rem; margin-bottom:0.4rem">
+    <a href="/publication/esgvi-uwb/">Gaussian variational inference with non-Gaussian factors for state estimation</a>.
+  </div>
+  <div style="font-size:0.85rem"> IEEE Robotics &amp; Automation Letters,
+  2026.</div>
+  
+  <div class="btn-links">
+    
+
+
+
+
+
+
+
+
+  
+    
+  
+
+
+
+<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://arxiv.org/pdf/2512.19855" target="_blank" rel="noopener">
+  PDF
+</a>
+
+
+
+<a href="#" class="btn btn-outline-primary btn-page-header btn-sm js-cite-modal"
+        data-filename="/publication/esgvi-uwb/cite.bib">
+  Cite
+</a>
+
+
+  
+  
+    
+  
+<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://github.com/decargroup/gvi_ws" target="_blank" rel="noopener">
+  Code
+</a>
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="btn btn-outline-primary btn-page-header btn-sm" href="https://doi.org/10.1109/LRA.2026.3653370" target="_blank" rel="noopener">
+  DOI
+</a>
 
 
 
